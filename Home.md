@@ -14,7 +14,7 @@ Carácter pasado como parámetro.
     public void soloLetras(KeyEvent evt){
          s = evt.getKeyChar();
          if(!Character.isLetter(s) && s != KeyEvent.VK_SPACE){
-            `evt.consume();
+            evt.consume();
          }
      }
 ```
