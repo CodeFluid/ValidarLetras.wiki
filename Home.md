@@ -10,10 +10,11 @@ Método que comprueba que el carácter pasado como parámetro es una letra. Si e
 Carácter pasado como parámetro.
 
 ###Ejemplo
-`   Character s;
+```   Character s;
     public void soloLetras(KeyEvent evt){
          s = evt.getKeyChar();
          if(!Character.isLetter(s) && s != KeyEvent.VK_SPACE){
             `evt.consume();
          }
-     }`
+     }
+```
